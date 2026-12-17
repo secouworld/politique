@@ -1,12 +1,17 @@
 # Politique — chronologie documentée des dirigeants
 
-Bibliothèque consultable des chefs d’État et dirigeants par pays, fonction et période. Le projet sépare le titre institutionnel réellement porté, les dates de mandat, les sources et le niveau de précision.
+Bibliothèque consultable des chefs d’État et dirigeants par pays, fonction et période. Le projet sépare le titre institutionnel réellement porté, les dates de mandat, les sources et le niveau de précision. La page permet de filtrer par pays, nom/fonction et période.
 
 ## État du corpus
 
-La première amorce porte sur la France et reprend les 25 personnes affichées par la page officielle de l’Élysée consacrée aux présidents de la République. Les périodes de cette page sont affichées à l’année près; elles ne constituent pas des dates exactes de début et de fin de mandat. Le jeu de données les marque donc explicitement `year_only` et conserve le libellé de la source.
+Deux corpus nationaux partiels sont actuellement proposés :
 
-Ce corpus n’est pas exhaustif depuis la formation historique de la France. Il ne couvre pas encore les dirigeants portant un autre titre, les présidences intérimaires, les périodes de transition, ni les régimes dont la continuité juridique est contestée. Aucune date unique de « création de la France » n’est imposée dans cette première version.
+- **France** : 25 personnes affichées dans la liste officielle des présidents de la République de l’Élysée.
+- **Royaume-Uni** : 80 périodes annuelles concernant 58 personnes dans l’index officiel GOV.UK des anciens Premiers ministres; plusieurs mandats d’une même personne restent distincts.
+
+Les périodes officielles sont souvent indiquées à l’année près; elles ne constituent pas des dates exactes de début et de fin de mandat. Ces données gardent explicitement cette précision. Les deux corpus sont partiels, ne couvrent pas tous les pays ni toutes les fonctions dirigeantes et ne doivent pas être présentés comme une chronologie mondiale exhaustive « depuis la création de chaque pays ».
+
+L’index GOV.UK est réutilisé sous Open Government Licence v3.0. Attribution : « Contains public sector information licensed under the Open Government Licence v3.0. »
 
 ## Utilisation
 
@@ -23,6 +28,8 @@ La page utilise uniquement les fichiers JSON et JavaScript du dépôt; aucune d�
 ## Fichiers
 
 - `data/leaders.json` : personnes et périodes transcrites, avec précision, statut et sources.
+- `data/uk-prime-ministers.json` : périodes de Premiers ministres transcrites de GOV.UK, avec limites et licence.
+- `scripts/import_uk_prime_ministers.py` : import reproductible de la liste GOV.UK; échoue sans modifier le fichier si la source ne peut être interprétée.
 - `docs/METHODOLOGIE.md` : règles de sélection et limites de couverture.
 - `docs/SCHEMA.md` : modèle de données et conventions de date.
 - `assets/app.js` et `assets/style.css` : interface de consultation statique.

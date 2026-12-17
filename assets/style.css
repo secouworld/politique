@@ -43,7 +43,10 @@ h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.2rem); }
 
 .controls { display: grid; gap: 8px; padding: 16px 20px; }
 .controls label { font-weight: 650; }
-.controls input { max-width: 440px; padding: 10px 12px; border: 1px solid #aeb8ca; border-radius: 7px; font: inherit; }
+.controls input, .controls select, .controls button { max-width: 440px; padding: 10px 12px; border: 1px solid #aeb8ca; border-radius: 7px; font: inherit; }
+.year-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 8px; }
+.year-filters input { width: 110px; }
+.year-filters button { cursor: pointer; color: #172033; background: #f8f9fc; }
 .result-count { color: #536078; }
 .table-wrap { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; text-align: left; }

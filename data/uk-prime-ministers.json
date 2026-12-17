@@ -1,0 +1,2162 @@
+{
+  "metadata": {
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "countryFormation": null,
+    "countryFormationNote": "No single formation date is asserted. The UK's constitutional history includes multiple unions and territorial changes.",
+    "scope": "GOV.UK's past Prime Ministers index. This documents heads of government, not monarchs or all heads of state.",
+    "completeness": "partial",
+    "officialIndex": "https://www.gov.uk/government/history/past-prime-ministers",
+    "datePrecision": "year_only",
+    "checkedOn": "2026-12-17",
+    "reuseLicence": "Open Government Licence v3.0",
+    "reuseLicenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "limitations": [
+      "The official list supplies year ranges, not exact start and end dates.",
+      "The source is a list of Prime Ministers, not a complete list of UK leaders or heads of state.",
+      "The entry for the serving government is not inferred from a past-officeholder list."
+    ]
+  },
+  "leaders": [
+    {
+      "id": "gb-pm-sir-robert-walpole-1721-1742",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Sir Robert Walpole",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Whig 1721 to 1742",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1721,
+      "endYear": 1742,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Sir Robert Walpole",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/robert-walpole"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Whig."
+    },
+    {
+      "id": "gb-pm-spencer-compton-1st-earl-of-wilmington-1742-1743",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Spencer Compton, 1st Earl of Wilmington",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Whig 1742 to 1743",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1742,
+      "endYear": 1743,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Spencer Compton, 1st Earl of Wilmington",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/spencer-compton-1st-earl-of-wilmington"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Whig."
+    },
+    {
+      "id": "gb-pm-henry-pelham-1743-1754",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Henry Pelham",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Whig 1743 to 1754",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1743,
+      "endYear": 1754,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Henry Pelham",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/henry-pelham"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Whig."
+    },
+    {
+      "id": "gb-pm-thomas-pelham-holles-1st-duke-of-newcastle-1754-1756",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Thomas Pelham-Holles 1st Duke of Newcastle",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Whig 1754 to 1756",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1754,
+      "endYear": 1756,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Thomas Pelham-Holles 1st Duke of Newcastle",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/thomas-pelham-holles-1st-duke-of-newcastle"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Whig."
+    },
+    {
+      "id": "gb-pm-william-cavendish-duke-of-devonshire-1756-1757",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "William Cavendish Duke of Devonshire",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Whig 1756 to 1757",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1756,
+      "endYear": 1757,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — William Cavendish Duke of Devonshire",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/william-cavendish-duke-of-devonshire"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Whig."
+    },
+    {
+      "id": "gb-pm-thomas-pelham-holles-1st-duke-of-newcastle-1757-1762",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Thomas Pelham-Holles 1st Duke of Newcastle",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Whig 1757 to 1762",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1757,
+      "endYear": 1762,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Thomas Pelham-Holles 1st Duke of Newcastle",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/thomas-pelham-holles-1st-duke-of-newcastle"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Whig."
+    },
+    {
+      "id": "gb-pm-john-stuart-3rd-earl-of-bute-1762-1763",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "John Stuart, 3rd Earl of Bute",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Tory 1762 to 1763",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1762,
+      "endYear": 1763,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — John Stuart, 3rd Earl of Bute",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/john-stuart-3rd-earl-of-bute"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Tory."
+    },
+    {
+      "id": "gb-pm-george-grenville-1763-1765",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "George Grenville",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Whig 1763 to 1765",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1763,
+      "endYear": 1765,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — George Grenville",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/george-grenville"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Whig."
+    },
+    {
+      "id": "gb-pm-charles-watson-wentworth-2nd-marquess-of-rockingham-1765-1766",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Charles Watson-Wentworth, 2nd Marquess of Rockingham",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Whig 1765 to 1766",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1765,
+      "endYear": 1766,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Charles Watson-Wentworth, 2nd Marquess of Rockingham",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/charles-watson-wentworth-2nd-marquess-of-rockingham"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Whig."
+    },
+    {
+      "id": "gb-pm-william-pitt-the-elder-1st-earl-of-chatham-1766-1768",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "William Pitt 'The Elder', 1st Earl of Chatham",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Whig 1766 to 1768",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1766,
+      "endYear": 1768,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — William Pitt 'The Elder', 1st Earl of Chatham",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/william-pitt-1st-earl-of-chatham"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Whig."
+    },
+    {
+      "id": "gb-pm-augustus-henry-fitzroy-3rd-duke-of-grafton-1768-1770",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Augustus Henry Fitzroy, 3rd Duke of Grafton",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Whig 1768 to 1770",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1768,
+      "endYear": 1770,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Augustus Henry Fitzroy, 3rd Duke of Grafton",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/augustus-henry-fitzroy-3rd-duke-of-grafton"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Whig."
+    },
+    {
+      "id": "gb-pm-lord-frederick-north-1770-1782",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Lord Frederick North",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Tory 1770 to 1782",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1770,
+      "endYear": 1782,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Lord Frederick North",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/frederick-north"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Tory."
+    },
+    {
+      "id": "gb-pm-charles-watson-wentworth-2nd-marquess-of-rockingham-1782-1782",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Charles Watson-Wentworth, 2nd Marquess of Rockingham",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Whig 1782 to 1782",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1782,
+      "endYear": 1782,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Charles Watson-Wentworth, 2nd Marquess of Rockingham",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/charles-watson-wentworth-2nd-marquess-of-rockingham"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Whig."
+    },
+    {
+      "id": "gb-pm-william-petty-2nd-earl-of-shelburne-1782-1783",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "William Petty, 2nd Earl of Shelburne",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Whig 1782 to 1783",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1782,
+      "endYear": 1783,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — William Petty, 2nd Earl of Shelburne",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/william-petty-2nd-earl-of-shelburne"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Whig."
+    },
+    {
+      "id": "gb-pm-william-cavendish-bentinck-duke-of-portland-1783-1783",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "William Cavendish-Bentinck Duke of Portland",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Whig 1783 to 1783",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1783,
+      "endYear": 1783,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — William Cavendish-Bentinck Duke of Portland",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/william-bentinck-duke-of-portland"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Whig."
+    },
+    {
+      "id": "gb-pm-william-pitt-the-younger-1783-1801",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "William Pitt 'The Younger'",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Tory and Whig 1783 to 1801",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1783,
+      "endYear": 1801,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — William Pitt 'The Younger'",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/william-pitt"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Tory and Whig."
+    },
+    {
+      "id": "gb-pm-henry-addington-1st-viscount-sidmouth-1801-1804",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Henry Addington 1st Viscount Sidmouth",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Tory 1801 to 1804",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1801,
+      "endYear": 1804,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Henry Addington 1st Viscount Sidmouth",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/henry-addington-1st-viscount-sidmouth"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Tory."
+    },
+    {
+      "id": "gb-pm-william-pitt-the-younger-1804-1806",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "William Pitt 'The Younger'",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Tory and Whig 1804 to 1806",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1804,
+      "endYear": 1806,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — William Pitt 'The Younger'",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/william-pitt"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Tory and Whig."
+    },
+    {
+      "id": "gb-pm-william-wyndham-grenville-1st-baron-grenville-1806-1807",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "William Wyndham Grenville, 1st Baron Grenville",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Whig 1806 to 1807",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1806,
+      "endYear": 1807,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — William Wyndham Grenville, 1st Baron Grenville",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/william-wyndham-grenville-1st-baron-grenville"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Whig."
+    },
+    {
+      "id": "gb-pm-william-cavendish-bentinck-duke-of-portland-1807-1809",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "William Cavendish-Bentinck Duke of Portland",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Whig 1807 to 1809",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1807,
+      "endYear": 1809,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — William Cavendish-Bentinck Duke of Portland",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/william-bentinck-duke-of-portland"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Whig."
+    },
+    {
+      "id": "gb-pm-spencer-perceval-1809-1812",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Spencer Perceval",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Tory 1809 to 1812",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1809,
+      "endYear": 1812,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Spencer Perceval",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/spencer-perceval"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Tory."
+    },
+    {
+      "id": "gb-pm-robert-banks-jenkinson-earl-of-liverpool-1812-1827",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Robert Banks Jenkinson Earl of Liverpool",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 1812 to 1827",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1812,
+      "endYear": 1827,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Robert Banks Jenkinson Earl of Liverpool",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/robert-banks-jenkinson-earl-of-liverpool"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-frederick-robinson-viscount-goderich-1827-1828",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Frederick Robinson, Viscount Goderich",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Tory 1827 to 1828",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1827,
+      "endYear": 1828,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Frederick Robinson, Viscount Goderich",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/frederick-robinson-viscount-goderich"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Tory."
+    },
+    {
+      "id": "gb-pm-george-canning-1827-1827",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "George Canning",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Tory 1827 to 1827",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1827,
+      "endYear": 1827,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — George Canning",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/george-canning"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Tory."
+    },
+    {
+      "id": "gb-pm-arthur-wellesley-1st-duke-of-wellington-1828-1830",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Arthur Wellesley, 1st Duke of Wellington",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Tory 1828 to 1830",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1828,
+      "endYear": 1830,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Arthur Wellesley, 1st Duke of Wellington",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/arthur-wellesley-1st-duke-of-wellington"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Tory."
+    },
+    {
+      "id": "gb-pm-charles-grey-2nd-earl-grey-1830-1834",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Charles Grey, 2nd Earl Grey",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Whig 1830 to 1834",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1830,
+      "endYear": 1834,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Charles Grey, 2nd Earl Grey",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/charles-grey-2nd-earl-grey"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Whig."
+    },
+    {
+      "id": "gb-pm-arthur-wellesley-1st-duke-of-wellington-1834-1834",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Arthur Wellesley, 1st Duke of Wellington",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Tory 1834 to 1834",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1834,
+      "endYear": 1834,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Arthur Wellesley, 1st Duke of Wellington",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/arthur-wellesley-1st-duke-of-wellington"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Tory."
+    },
+    {
+      "id": "gb-pm-sir-robert-peel-2nd-baronet-1834-1835",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Sir Robert Peel 2nd Baronet",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 1834 to 1835",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1834,
+      "endYear": 1835,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Sir Robert Peel 2nd Baronet",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/robert-peel-2nd-baronet"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-william-lamb-2nd-viscount-melbourne-1834-1834",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "William Lamb, 2nd Viscount Melbourne",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Whig 1834 to 1834",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1834,
+      "endYear": 1834,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — William Lamb, 2nd Viscount Melbourne",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/william-lamb-2nd-viscount-melbourne"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Whig."
+    },
+    {
+      "id": "gb-pm-william-lamb-2nd-viscount-melbourne-1835-1841",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "William Lamb, 2nd Viscount Melbourne",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Whig 1835 to 1841",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1835,
+      "endYear": 1841,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — William Lamb, 2nd Viscount Melbourne",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/william-lamb-2nd-viscount-melbourne"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Whig."
+    },
+    {
+      "id": "gb-pm-sir-robert-peel-2nd-baronet-1841-1846",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Sir Robert Peel 2nd Baronet",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 1841 to 1846",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1841,
+      "endYear": 1846,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Sir Robert Peel 2nd Baronet",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/robert-peel-2nd-baronet"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-lord-john-russell-1st-earl-russell-1846-1852",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Lord John Russell, 1st Earl Russell",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Whig 1846 to 1852",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1846,
+      "endYear": 1852,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Lord John Russell, 1st Earl Russell",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/lord-john-russell-1st-earl-russell"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Whig."
+    },
+    {
+      "id": "gb-pm-edward-smith-stanley-14th-earl-of-derby-1852-1852",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Edward Smith Stanley, 14th Earl of Derby",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Tory and Whig 1852 to 1852",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1852,
+      "endYear": 1852,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Edward Smith Stanley, 14th Earl of Derby",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/edward-smith-stanley-14th-earl-of-derby"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Tory and Whig."
+    },
+    {
+      "id": "gb-pm-george-hamilton-gordon-earl-of-aberdeen-1852-1855",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "George Hamilton Gordon Earl of Aberdeen",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 1852 to 1855",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1852,
+      "endYear": 1855,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — George Hamilton Gordon Earl of Aberdeen",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/george-hamilton-gordon-earl-of-aberdeen"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-henry-john-temple-3rd-viscount-palmerston-1855-1858",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Henry John Temple, 3rd Viscount Palmerston",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Whig and Liberal 1855 to 1858",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1855,
+      "endYear": 1858,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Henry John Temple, 3rd Viscount Palmerston",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/henry-john-temple-3rd-viscount-palmerston"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Whig and Liberal."
+    },
+    {
+      "id": "gb-pm-edward-smith-stanley-14th-earl-of-derby-1858-1859",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Edward Smith Stanley, 14th Earl of Derby",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Tory and Whig 1858 to 1859",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1858,
+      "endYear": 1859,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Edward Smith Stanley, 14th Earl of Derby",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/edward-smith-stanley-14th-earl-of-derby"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Tory and Whig."
+    },
+    {
+      "id": "gb-pm-henry-john-temple-3rd-viscount-palmerston-1859-1865",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Henry John Temple, 3rd Viscount Palmerston",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Whig and Liberal 1859 to 1865",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1859,
+      "endYear": 1865,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Henry John Temple, 3rd Viscount Palmerston",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/henry-john-temple-3rd-viscount-palmerston"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Whig and Liberal."
+    },
+    {
+      "id": "gb-pm-lord-john-russell-1st-earl-russell-1865-1866",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Lord John Russell, 1st Earl Russell",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Whig 1865 to 1866",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1865,
+      "endYear": 1866,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Lord John Russell, 1st Earl Russell",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/lord-john-russell-1st-earl-russell"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Whig."
+    },
+    {
+      "id": "gb-pm-edward-smith-stanley-14th-earl-of-derby-1866-1868",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Edward Smith Stanley, 14th Earl of Derby",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Tory and Whig 1866 to 1868",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1866,
+      "endYear": 1868,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Edward Smith Stanley, 14th Earl of Derby",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/edward-smith-stanley-14th-earl-of-derby"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Tory and Whig."
+    },
+    {
+      "id": "gb-pm-benjamin-disraeli-the-earl-of-beaconsfield-1868-1868",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Benjamin Disraeli, the Earl of Beaconsfield",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 1868 to 1868",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1868,
+      "endYear": 1868,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Benjamin Disraeli, the Earl of Beaconsfield",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/benjamin-disraeli-the-earl-of-beaconsfield"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-william-ewart-gladstone-1868-1874",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "William Ewart Gladstone",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Liberal 1868 to 1874",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1868,
+      "endYear": 1874,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — William Ewart Gladstone",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/william-ewart-gladstone"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Liberal."
+    },
+    {
+      "id": "gb-pm-benjamin-disraeli-the-earl-of-beaconsfield-1874-1880",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Benjamin Disraeli, the Earl of Beaconsfield",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 1874 to 1880",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1874,
+      "endYear": 1880,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Benjamin Disraeli, the Earl of Beaconsfield",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/benjamin-disraeli-the-earl-of-beaconsfield"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-william-ewart-gladstone-1880-1885",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "William Ewart Gladstone",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Liberal 1880 to 1885",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1880,
+      "endYear": 1885,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — William Ewart Gladstone",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/william-ewart-gladstone"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Liberal."
+    },
+    {
+      "id": "gb-pm-robert-gascoyne-cecil-3rd-marquess-of-salisbury-1885-1886",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Robert Gascoyne-Cecil, 3rd Marquess of Salisbury",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 1885 to 1886",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1885,
+      "endYear": 1886,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Robert Gascoyne-Cecil, 3rd Marquess of Salisbury",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/robert-gascoyne-cecil"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-robert-gascoyne-cecil-3rd-marquess-of-salisbury-1886-1892",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Robert Gascoyne-Cecil, 3rd Marquess of Salisbury",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 1886 to 1892",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1886,
+      "endYear": 1892,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Robert Gascoyne-Cecil, 3rd Marquess of Salisbury",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/robert-gascoyne-cecil"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-william-ewart-gladstone-1886-1886",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "William Ewart Gladstone",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Liberal 1886 to 1886",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1886,
+      "endYear": 1886,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — William Ewart Gladstone",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/william-ewart-gladstone"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Liberal."
+    },
+    {
+      "id": "gb-pm-william-ewart-gladstone-1892-1894",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "William Ewart Gladstone",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Liberal 1892 to 1894",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1892,
+      "endYear": 1894,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — William Ewart Gladstone",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/william-ewart-gladstone"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Liberal."
+    },
+    {
+      "id": "gb-pm-archibald-primrose-5th-earl-of-rosebery-1894-1895",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Archibald Primrose, 5th Earl of Rosebery",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Liberal 1894 to 1895",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1894,
+      "endYear": 1895,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Archibald Primrose, 5th Earl of Rosebery",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/archibald-primrose-5th-earl-of-rosebery"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Liberal."
+    },
+    {
+      "id": "gb-pm-robert-gascoyne-cecil-3rd-marquess-of-salisbury-1895-1902",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Robert Gascoyne-Cecil, 3rd Marquess of Salisbury",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 1895 to 1902",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1895,
+      "endYear": 1902,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Robert Gascoyne-Cecil, 3rd Marquess of Salisbury",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/robert-gascoyne-cecil"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-arthur-james-balfour-1902-1905",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Arthur James Balfour",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 1902 to 1905",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1902,
+      "endYear": 1905,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Arthur James Balfour",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/arthur-james-balfour"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-sir-henry-campbell-bannerman-1905-1908",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Sir Henry Campbell-Bannerman",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Liberal 1905 to 1908",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1905,
+      "endYear": 1908,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Sir Henry Campbell-Bannerman",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/henry-campbell-bannerman"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Liberal."
+    },
+    {
+      "id": "gb-pm-herbert-henry-asquith-1908-1916",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Herbert Henry Asquith",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Liberal 1908 to 1916",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1908,
+      "endYear": 1916,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Herbert Henry Asquith",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/herbert-henry-asquith"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Liberal."
+    },
+    {
+      "id": "gb-pm-david-lloyd-george-1916-1922",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "David Lloyd George",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Liberal 1916 to 1922",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1916,
+      "endYear": 1922,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — David Lloyd George",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/david-lloyd-george"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Liberal."
+    },
+    {
+      "id": "gb-pm-andrew-bonar-law-1922-1923",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Andrew Bonar Law",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 1922 to 1923",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1922,
+      "endYear": 1923,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Andrew Bonar Law",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/andrew-bonar-law"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-stanley-baldwin-1923-1924",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Stanley Baldwin",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 1923 to 1924",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1923,
+      "endYear": 1924,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Stanley Baldwin",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/stanley-baldwin"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-james-ramsay-macdonald-1924-1924",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "James Ramsay MacDonald",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Labour 1924 to 1924",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1924,
+      "endYear": 1924,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — James Ramsay MacDonald",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/james-ramsay-macdonald"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Labour."
+    },
+    {
+      "id": "gb-pm-stanley-baldwin-1924-1929",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Stanley Baldwin",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 1924 to 1929",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1924,
+      "endYear": 1929,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Stanley Baldwin",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/stanley-baldwin"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-james-ramsay-macdonald-1929-1935",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "James Ramsay MacDonald",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Labour 1929 to 1935",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1929,
+      "endYear": 1935,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — James Ramsay MacDonald",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/james-ramsay-macdonald"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Labour."
+    },
+    {
+      "id": "gb-pm-stanley-baldwin-1935-1937",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Stanley Baldwin",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 1935 to 1937",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1935,
+      "endYear": 1937,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Stanley Baldwin",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/stanley-baldwin"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-neville-chamberlain-1937-1940",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Neville Chamberlain",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 1937 to 1940",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1937,
+      "endYear": 1940,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Neville Chamberlain",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/neville-chamberlain"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-sir-winston-churchill-1940-1945",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Sir Winston Churchill",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 1940 to 1945",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1940,
+      "endYear": 1945,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Sir Winston Churchill",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/winston-churchill"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-clement-attlee-1945-1951",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Clement Attlee",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Labour 1945 to 1951",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1945,
+      "endYear": 1951,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Clement Attlee",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/clement-attlee"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Labour."
+    },
+    {
+      "id": "gb-pm-sir-winston-churchill-1951-1955",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Sir Winston Churchill",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 1951 to 1955",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1951,
+      "endYear": 1955,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Sir Winston Churchill",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/winston-churchill"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-sir-anthony-eden-1955-1957",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Sir Anthony Eden",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 1955 to 1957",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1955,
+      "endYear": 1957,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Sir Anthony Eden",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/anthony-eden"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-harold-macmillan-1957-1963",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Harold Macmillan",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 1957 to 1963",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1957,
+      "endYear": 1963,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Harold Macmillan",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/harold-macmillan"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-sir-alec-douglas-home-1963-1964",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Sir Alec Douglas-Home",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 1963 to 1964",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1963,
+      "endYear": 1964,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Sir Alec Douglas-Home",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/alec-douglas-home"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-harold-wilson-1964-1970",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Harold Wilson",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Labour 1964 to 1970",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1964,
+      "endYear": 1970,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Harold Wilson",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/harold-wilson"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Labour."
+    },
+    {
+      "id": "gb-pm-sir-edward-heath-1970-1974",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Sir Edward Heath",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 1970 to 1974",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1970,
+      "endYear": 1974,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Sir Edward Heath",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/edward-heath"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-harold-wilson-1974-1976",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Harold Wilson",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Labour 1974 to 1976",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1974,
+      "endYear": 1976,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Harold Wilson",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/harold-wilson"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Labour."
+    },
+    {
+      "id": "gb-pm-james-callaghan-1976-1979",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "James Callaghan",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Labour 1976 to 1979",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1976,
+      "endYear": 1979,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — James Callaghan",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/james-callaghan"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Labour."
+    },
+    {
+      "id": "gb-pm-baroness-thatcher-1979-1990",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "Baroness Thatcher",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 1979 to 1990",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1979,
+      "endYear": 1990,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — Baroness Thatcher",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/margaret-thatcher"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-the-rt-hon-sir-john-major-kg-ch-1990-1997",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "The Rt Hon Sir John Major KG CH",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 1990 to 1997",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1990,
+      "endYear": 1997,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — The Rt Hon Sir John Major KG CH",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/john-major"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-the-rt-hon-sir-tony-blair-kg-1997-2007",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "The Rt Hon Sir Tony Blair KG",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Labour 1997 to 2007",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 1997,
+      "endYear": 2007,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — The Rt Hon Sir Tony Blair KG",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/tony-blair"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Labour."
+    },
+    {
+      "id": "gb-pm-the-rt-hon-gordon-brown-2007-2010",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "The Rt Hon Gordon Brown",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Labour 2007 to 2010",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 2007,
+      "endYear": 2010,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — The Rt Hon Gordon Brown",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/gordon-brown"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Labour."
+    },
+    {
+      "id": "gb-pm-the-rt-hon-lord-cameron-2010-2016",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "The Rt Hon Lord Cameron",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 2010 to 2016",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 2010,
+      "endYear": 2016,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — The Rt Hon Lord Cameron",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/david-cameron"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-the-rt-hon-theresa-may-2016-2019",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "The Rt Hon Theresa May",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "Conservative 2016 to 2019",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 2016,
+      "endYear": 2019,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        },
+        {
+          "role": "official_biography",
+          "title": "GOV.UK — The Rt Hon Theresa May",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/theresa-may"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: Conservative."
+    },
+    {
+      "id": "gb-pm-the-rt-hon-boris-johnson-2019-2022",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "The Rt Hon Boris Johnson",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "2019 to 2022",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 2019,
+      "endYear": 2022,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: 2019 to 2022."
+    },
+    {
+      "id": "gb-pm-the-rt-hon-elizabeth-truss-2022-2022",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "The Rt Hon Elizabeth Truss",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "2022 to 2022",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 2022,
+      "endYear": 2022,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: 2022 to 2022."
+    },
+    {
+      "id": "gb-pm-the-rt-hon-rishi-sunak-mp-2022-2024",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "The Rt Hon Rishi Sunak MP",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "2022 to 2024",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 2022,
+      "endYear": 2024,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: 2022 to 2024."
+    },
+    {
+      "id": "gb-pm-the-rt-hon-sir-keir-starmer-kcb-kc-mp-2024-2026",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "person": "The Rt Hon Sir Keir Starmer KCB KC MP",
+      "officeTitle": "Prime Minister of the United Kingdom",
+      "periodLabel": "2024 to 2026",
+      "startDate": null,
+      "endDate": null,
+      "startYear": 2024,
+      "endYear": 2026,
+      "datePrecision": "year_only",
+      "status": "historical_year_range",
+      "sources": [
+        {
+          "role": "official_index",
+          "title": "GOV.UK — Past Prime Ministers",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers"
+        }
+      ],
+      "notes": "The source provides years, not exact appointment or departure dates. This is a head-of-government entry, not a head-of-state entry. Party label transcribed from the source: 2024 to 2026."
+    }
+  ]
+}
