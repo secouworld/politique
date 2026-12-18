@@ -6,10 +6,44 @@ const countrySelect = document.querySelector("#country");
 const yearFromInput = document.querySelector("#year-from");
 const yearToInput = document.querySelector("#year-to");
 const clearFiltersButton = document.querySelector("#clear-filters");
+const exportCsvButton = document.querySelector("#export-csv");
 const coverage = document.querySelector("#coverage");
 const resultCount = document.querySelector("#result-count");
 const error = document.querySelector("#error");
 let leaders = [];
+let visibleLeaders = [];
+
+function csvCell(value) {
+  let text = String(value ?? "");
+  if (/^[\t\r\n ]*[=+\-@]/.test(text)) text = `'${text}`;
+  return `"${text.replaceAll('"', '""')}"`;
+}
+
+function downloadVisibleCsv() {
+  if (visibleLeaders.length === 0) return;
+
+  const rows = [
+    ["Pays", "Titulaire", "Fonction", "Période source", "Précision", "Statut", "Sources"],
+    ...visibleLeaders.map((leader) => [
+      leader.country || leader._countryName || "Pays non précisé",
+      leader.person,
+      leader.officeTitle,
+      leader.periodLabel,
+      leader.datePrecision === "year_only" ? "Année seulement" : leader.datePrecision || "À vérifier",
+      leader.status || "",
+      leader.sources.map((source) => `${source.title || "Source"}: ${source.url}`).join(" | "),
+    ]),
+  ];
+  const csv = `\uFEFF${rows.map((row) => row.map(csvCell).join(",")).join("\r\n")}\r\n`;
+  const url = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = `politique-dirigeants-${new Date().toISOString().slice(0, 10)}.csv`;
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
 
 function getYears(leader) {
   if (Number.isInteger(leader.startYear) || Number.isInteger(leader.endYear)) {
@@ -45,7 +79,7 @@ function render() {
   const yearFrom = yearFromInput.value ? Number(yearFromInput.value) : null;
   const yearTo = yearToInput.value ? Number(yearToInput.value) : null;
 
-  const visible = leaders.filter((leader) => {
+  visibleLeaders = leaders.filter((leader) => {
     const countryCode = leader.countryCode || leader._countryCode || "";
     const countryName = leader.country || leader._countryName || "Pays non précisé";
     if (country && country !== (countryCode || countryName)) return false;
@@ -59,7 +93,7 @@ function render() {
     return true;
   });
 
-  tableBody.replaceChildren(...visible.map((leader) => {
+  tableBody.replaceChildren(...visibleLeaders.map((leader) => {
     const row = document.createElement("tr");
     const countryCell = document.createElement("td");
     const personCell = document.createElement("td");
@@ -91,7 +125,8 @@ function render() {
     row.append(countryCell, personCell, titleCell, periodCell, precisionCell, sourcesCell);
     return row;
   }));
-  resultCount.textContent = `${visible.length} entrée${visible.length === 1 ? "" : "s"} affichée${visible.length === 1 ? "" : "s"} sur ${leaders.length}`;
+  resultCount.textContent = `${visibleLeaders.length} entrée${visibleLeaders.length === 1 ? "" : "s"} affichée${visibleLeaders.length === 1 ? "" : "s"} sur ${leaders.length}`;
+  exportCsvButton.disabled = visibleLeaders.length === 0;
 }
 
 async function loadCorpora() {
@@ -133,6 +168,7 @@ clearFiltersButton.addEventListener("click", () => {
   yearToInput.value = "";
   render();
 });
+exportCsvButton.addEventListener("click", downloadVisibleCsv);
 
 loadCorpora().catch((cause) => {
   error.hidden = false;

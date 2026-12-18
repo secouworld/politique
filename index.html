@@ -28,9 +28,11 @@
         <label for="year-to">à</label>
         <input id="year-to" type="number" inputmode="numeric" min="1" max="2100" placeholder="Année">
         <button id="clear-filters" type="button">Effacer les filtres</button>
+        <button id="export-csv" type="button" disabled>Télécharger les résultats (CSV)</button>
       </div>
     </section>
     <p id="result-count" class="result-count" aria-live="polite"></p>
+    <p class="export-note">Le CSV reprend uniquement les résultats affichés, avec leurs sources et leur niveau de précision. <a href="docs/EXPORT-CSV.md">Guide d’export</a></p>
     <div class="table-wrap">
       <table>
         <thead><tr><th>Pays</th><th>Titulaire</th><th>Fonction attestée</th><th>Période source</th><th>Précision</th><th>Sources</th></tr></thead>

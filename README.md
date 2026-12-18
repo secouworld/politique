@@ -23,7 +23,7 @@ python -m http.server 8000
 
 Puis ouvrir `http://localhost:8000/sources-ouvertes/16-politique/` si le serveur est lancé depuis le dossier parent, ou `http://localhost:8000/` s’il est lancé dans ce répertoire.
 
-La page utilise uniquement les fichiers JSON et JavaScript du dépôt; aucune dépendance CDN n’est requise.
+La page utilise uniquement les fichiers JSON et JavaScript du dépôt; aucune dépendance CDN n’est requise. Les résultats visibles peuvent être téléchargés en CSV avec les filtres, sources et niveaux de précision courants.
 
 ## Fichiers
 
@@ -32,6 +32,7 @@ La page utilise uniquement les fichiers JSON et JavaScript du dépôt; aucune d�
 - `scripts/import_uk_prime_ministers.py` : import reproductible de la liste GOV.UK; échoue sans modifier le fichier si la source ne peut être interprétée.
 - `docs/METHODOLOGIE.md` : règles de sélection et limites de couverture.
 - `docs/SCHEMA.md` : modèle de données et conventions de date.
+- `docs/EXPORT-CSV.md` : contenu, portée et précautions du téléchargement CSV.
 - `assets/app.js` et `assets/style.css` : interface de consultation statique.
 
 Les dates manquantes ne doivent pas être déduites d’une année approximative. Les ajouts doivent citer des sources officielles ou d’archives et, lorsque c’est possible, une source historique indépendante de référence.
